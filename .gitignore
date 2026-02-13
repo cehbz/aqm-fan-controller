@@ -1,0 +1,15 @@
+# KiCad auto-generated / temp files
+fp-info-cache
+~*.lck
+_autosave-*
+#auto_saved_files#
+*.bak
+
+# KiCad backups - redundant with git history
+aqm_fan_controller-backups/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
