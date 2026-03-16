@@ -142,7 +142,7 @@
 	(constraint clearance (min 0.15mm))
 )
 
-# this rule is useful if your THT parts will be wave soldered, but not if they're hand soldered
+# this rule is useful if your THT parts will be wave soldered, but not if they're hand, hot air, hot plate, or oven soldered
 # (rule "Clearance: THT to SMD"
 # 	(condition "A.Type == 'pad' && B.Type == 'pad' && A.Pad_Type == 'through-hole' && B.Pad_Type == 'smd'")
 # 	(constraint clearance (min 3.05mm))
@@ -150,6 +150,7 @@
 
 (rule "Clearance: mask to track"
 	(layer outer)
-	(condition "A.Type == 'mask' && B.Type == 'track'")	
+	(condition "A.Type == 'mask' && B.Type == 'track'")
 	(constraint clearance (min 0.15mm))
 )
+

@@ -37,9 +37,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 1.599997,
-          "height": 2.4,
-          "width": 2.4
+          "drill": 0.0,
+          "height": 1.8,
+          "width": 2.5
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -48,7 +48,7 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.5
+          "min_clearance": 0.0
         }
       },
       "diff_pair_dimensions": [
@@ -58,7 +58,168 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "assertion_failure|102560355|103500000|c0eb3c5c-6535-4649-bbb4-c256673d2450|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|102560355|107000000|606477a9-9d9d-480d-b201-0046d736b1f3|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|102560355|110500000|d6af0765-64e0-48c0-92a9-3cf3bf60015c|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|102560355|114000000|7e33c56e-1128-4da0-88f9-780c60cde119|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|129770173|104340000|cbc66a8b-b1b5-48d0-b06e-3f8fd8c609c4|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|129770173|106160000|b5f0df55-85a2-4e48-8b65-c7b344476af3|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|129770173|108340000|4b08a8bd-b976-49f7-9e0a-5cbb0a221cf1|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|129770173|110160000|f76aea9b-19f9-45c4-b0c0-642cb72c692d|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|74740000|102240000|e231bd74-b003-4aaf-af42-70e0693a55cf|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|74740000|106695563|47952ac6-1cf9-40b6-adb0-a17e376d02c0|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|75502500|108312500|90dc3fac-4bf7-468a-8404-9982da33d9cd|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|75804437|107760000|9f32132a-3177-4ed2-8ede-a61ff2944cd8|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|75804437|107760000|d68757ac-3044-403b-a863-041282f43a28|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|75815000|108625000|7ed99cf3-3d47-424e-88ce-9b5d6313fea8|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|79195563|107760000|1933cea9-0eda-4e7b-ac36-8a6de18d5f49|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|79195563|107760000|80b29bce-e3f1-4115-9152-597cb958a848|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|80260000|102240000|dede2728-6194-4475-b83d-ae80238da0be|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|80260000|106695563|ad7184b9-0301-430e-a8ea-14f8a533950b|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|81281891|103240000|5763f956-c332-425d-b6c2-2c018e1e4e1d|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|84581891|103240000|4e9bfd34-f549-47d7-8f60-f9c8c4858b45|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|84581891|103240000|e1ba8830-22d9-4686-85c9-807de47e34e6|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|90961252|101840000|a704743a-3a48-489e-8f51-eb2e29ce16fe|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|90961252|103660000|071ac4ba-425b-4697-93f3-8c7a74671c56|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|90986252|101160000|eae2486a-0989-49df-b7c8-2c68f8b9a8cc|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|90986252|99340000|3e82429d-9a00-4d71-9be0-c528a564f343|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|91211252|107340000|250780f2-4ccd-4412-ab56-bf0116704a99|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|91211252|109160000|6e62327d-b6be-47dd-b7a6-5df37b52f444|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|91611252|104700000|e06fe169-9cc4-4818-8f18-c974879b5a40|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|91611252|106520000|930bed18-410a-4c6c-84cf-7aaff476aafc|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|93340000|112227064|a92e584c-adfe-4059-937b-9229b971af9a|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|95160000|112227064|c26f22fe-459c-4cb9-a2a8-b7258511aee0|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|96340000|112227064|0d6ef9c1-7118-4770-a468-aad3f0a65ac9|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|97090000|105313748|f0fb7685-7f14-4161-af25-9d3c5489f146|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|98160000|112227064|df1a3038-79b6-4a5b-b678-ec6399c07af8|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "assertion_failure|98910000|105313748|61b18e45-3b7c-4bea-8b13-0049de5d826f|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "clearance|94150000|106100000|12237f9d-bdc2-4e90-b010-cf37f6ed1260|f91cc83b-b92a-45da-b677-c7f263617c3f",
+          ""
+        ],
+        [
+          "clearance|94800000|107200000|93b655f0-1f01-44d3-8eef-ab6e83e8c583|a5306b16-c7d9-4cc1-a926-59e20d21a182",
+          ""
+        ],
+        [
+          "clearance|94800000|107200000|a5306b16-c7d9-4cc1-a926-59e20d21a182|e6c8fb87-a9b6-4aad-9886-ec00206d7d07",
+          ""
+        ],
+        [
+          "clearance|95100000|106100000|f91cc83b-b92a-45da-b677-c7f263617c3f|20b99873-dfd7-4bee-a46f-d717a0ffe22c",
+          ""
+        ],
+        [
+          "clearance|97350000|104875000|a61090c5-1109-485e-9cee-ea83fdffa243|ae87da15-9d15-4f30-b992-9c07c932e6c9",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -188,6 +349,9 @@
       ],
       "track_widths": [
         0.0,
+        0.3,
+        0.5,
+        0.8,
         1.0
       ],
       "tuning_pattern_settings": {
@@ -220,6 +384,22 @@
         {
           "diameter": 0.0,
           "drill": 0.0
+        },
+        {
+          "diameter": 0.6,
+          "drill": 0.3
+        },
+        {
+          "diameter": 1.5,
+          "drill": 0.6
+        },
+        {
+          "diameter": 2.4,
+          "drill": 1.0
+        },
+        {
+          "diameter": 3.0,
+          "drill": 1.2
         }
       ],
       "zones_allow_external_fillets": false
@@ -490,13 +670,41 @@
       },
       {
         "clearance": 0.8,
+        "diff_pair_gap": 1.2,
+        "diff_pair_width": 1.0,
+        "microvia_diameter": 1.2,
+        "microvia_drill": 0.5,
+        "name": "+12V",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.0,
+        "via_diameter": 3.0,
+        "via_drill": 1.2
+      },
+      {
+        "clearance": 0.4,
+        "diff_pair_gap": 0.6,
+        "diff_pair_width": 0.5,
+        "microvia_diameter": 0.6,
+        "microvia_drill": 0.25,
+        "name": "+3.3V",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "via_diameter": 1.5,
+        "via_drill": 0.6
+      },
+      {
+        "clearance": 0.8,
         "diff_pair_gap": 1.0,
         "diff_pair_width": 0.8,
         "microvia_diameter": 1.0,
         "microvia_drill": 0.4,
         "name": "+5V",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
+        "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.8,
         "via_diameter": 2.4,
@@ -510,7 +718,7 @@
         "microvia_drill": 0.25,
         "name": "GND",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
+        "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.5,
         "via_diameter": 1.5,
@@ -532,8 +740,12 @@
         "pattern": "GND"
       },
       {
-        "netclass": "GND",
+        "netclass": "+3.3V",
         "pattern": "+3.3V"
+      },
+      {
+        "netclass": "+12V",
+        "pattern": "+12V"
       }
     ]
   },
