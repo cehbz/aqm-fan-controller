@@ -2,11 +2,15 @@
 fp-info-cache
 ~*.lck
 _autosave-*
-#auto_saved_files#
+\#auto_saved_files\#
 *.bak
+*.rpt
 
 # KiCad backups - redundant with git history
 aqm_fan_controller-backups/
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.kicad_net
 
 # macOS
 .DS_Store
