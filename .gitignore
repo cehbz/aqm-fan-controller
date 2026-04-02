@@ -1,3 +1,14 @@
+# ESP-IDF build artifacts
+firmware/build/
+firmware/sdkconfig
+firmware/sdkconfig.old
+firmware/managed_components/
+firmware/dependencies.lock
+firmware/.cache/
+
+# Secrets
+firmware/main/wifi_credentials.h
+
 # KiCad auto-generated / temp files
 fp-info-cache
 ~*.lck
@@ -12,8 +23,12 @@ aqm_fan_controller-backups/
 *.kicad_pcb-bak
 *.kicad_net
 
+# KiCad local history
+.history/
+
 # macOS
 .DS_Store
 
-# IDE
+# IDE / tools
 .vscode/
+.claude/
